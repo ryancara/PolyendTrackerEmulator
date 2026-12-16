@@ -1,0 +1,51 @@
+sha256=fe0bec9ce4c142c07ea9a9d6e6dbea7a3d3bd73951ced18963ec08133dcac4f0 bytes=1661596 msp=0x20058000 entry=0x60030319 stub=True
+60030318 cpsid i
+6003031a ldr r5, [pc, #0x90]
+6003031c msr msp, r5
+60030320 ldr r3, [pc, #0x8c]
+60030322 ldr r2, [pc, #0x90]
+60030324 str r2, [r3, #0x44]
+stub GPR+0x44 <- 0xaaaaabfd
+60030326 ldr r2, [r3, #0x40]
+60030328 orr r2, r2, #4
+6003032c str r2, [r3, #0x40]
+stub GPR+0x40 <- 0x00000004
+6003032e bl #0x6008c9f0
+6008c9f0 ldr r3, [pc, #0xcc]
+6008c9f2 ldr r2, [pc, #0xd0]
+6008c9f4 ldr.w r1, [r3, #0x88]
+STOP pc=0x6008c9f4 read32 0xe000ed88
+sha256=ac94679c1924465bcf3be496f94d775c62b7b19ace8d34341aabb6ab2d6e86e0 bytes=1332848 msp=0x20058000 entry=0x60030319 stub=True
+60030318 cpsid i
+6003031a ldr r5, [pc, #0x90]
+6003031c msr msp, r5
+60030320 ldr r3, [pc, #0x8c]
+60030322 ldr r2, [pc, #0x90]
+60030324 str r2, [r3, #0x44]
+stub GPR+0x44 <- 0xaaaaabfd
+60030326 ldr r2, [r3, #0x40]
+60030328 orr r2, r2, #4
+6003032c str r2, [r3, #0x40]
+stub GPR+0x40 <- 0x00000004
+6003032e bl #0x6005cd20
+6005cd20 ldr r3, [pc, #0xcc]
+6005cd22 ldr r2, [pc, #0xd0]
+6005cd24 ldr.w r1, [r3, #0x88]
+STOP pc=0x6005cd24 read32 0xe000ed88
+sha256=3193b9fbc4c3dcbdc41b460050141edb66b18cabb9df8ae115cb96790a0ce6f4 bytes=1332800 msp=0x20058000 entry=0x60030319 stub=True
+60030318 cpsid i
+6003031a ldr r5, [pc, #0x90]
+6003031c msr msp, r5
+60030320 ldr r3, [pc, #0x8c]
+60030322 ldr r2, [pc, #0x90]
+60030324 str r2, [r3, #0x44]
+stub GPR+0x44 <- 0xaaaaabfd
+60030326 ldr r2, [r3, #0x40]
+60030328 orr r2, r2, #4
+6003032c str r2, [r3, #0x40]
+stub GPR+0x40 <- 0x00000004
+6003032e bl #0x6005cd20
+6005cd20 ldr r3, [pc, #0xcc]
+6005cd22 ldr r2, [pc, #0xd0]
+6005cd24 ldr.w r1, [r3, #0x88]
+STOP pc=0x6005cd24 read32 0xe000ed88

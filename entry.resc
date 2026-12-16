@@ -1,0 +1,8 @@
+mach create
+machine LoadPlatformDescription @m7.repl
+sysbus LoadBinary @ce.bin 0x60030000
+cpu VectorTableOffset 0x60030000
+cpu Step 20
+cpu PC
+cpu SP
+quit
