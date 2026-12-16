@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.ptf
+*.psyn
+*.ptfx
+*.axf
+*.bin
+*.elf
+*.o
+/strict.txt
+/gpr.txt
